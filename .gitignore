@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+*.tmp
+output.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
