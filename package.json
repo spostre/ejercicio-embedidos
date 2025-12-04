@@ -1,5 +1,23 @@
 {
+  "name": "ejercicio-embedidos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spostre/ejercicio-embedidos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
   "type": "module",
+  "bugs": {
+    "url": "https://github.com/spostre/ejercicio-embedidos/issues"
+  },
+  "homepage": "https://github.com/spostre/ejercicio-embedidos#readme",
   "dependencies": {
     "tiktoken": "^1.0.22"
   }
